@@ -1,4 +1,4 @@
 {
-  "current_episode_index": 11,
-  "previous_episode_summary": "In Episode 11 (Hybrid Search and Cross-Encoder Re-Ranking), we explored: {\n  \"episode\": 11,\n  \"title\": \"Hybrid Search and Cross-Encoder Re-Ranking\",\n  \"recap\": \"Yesterday, we broke down hybrid search, showing how pairing traditional BM25 keyword matching with dense vector embeddings captures both exact terms and deep semantic context. We then explored cross-encoders, highlighting how joint scoring of query-document pairs dramatically boosts ranking precision compared to bi-encoder retrieval alone. Finally, we tied it together by showing that this two-stage pipeline gives you the ultimate balance between low-latency retrieval at scale and top-tier relevance for the final results.\"\n}"
+  "current_episode_index": 12,
+  "previous_episode_summary": "In Episode 12 (Graph Memory and Knowledge Graphs (GraphRAG)), we explored: [\n  \"Yesterday we explored how Graph Memory and Knowledge Graphs enhance RAG systems by mapping complex relationships between data points.\",\n  \"We discussed how this interconnected approach overcomes traditional vector search limitations to retrieve deeply contextual and accurate information.\",\n  \"Tune in today as we break down practical strategies for implementing GraphRAG in your own AI architectures.\"\n]"
 }

@@ -2,6 +2,13 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <item>
+      <title>Episode 12: Graph Memory and Knowledge Graphs (GraphRAG)</title>
+      <description>When vector similarity is not enough: nodes, entities, and directed relationships. Storing temporal knowledge (e.g., 'Sophie moved to Amsterdam in 2024') in an entity graph. Homework: Create a simple entity-relation JSON table connecting your key contacts, projects, and recurring commitments.</description>
+      <pubDate>Sun, 29 Nov 2026 03:46:55 GMT</pubDate>
+      <enclosure url="https://ThierryGerritse.github.io/keep-learning/agent_ep_12_2026-11-29_0331.wav" type="audio/wav" length="29465324" />
+      <guid>https://ThierryGerritse.github.io/keep-learning/agent_ep_12_2026-11-29_0331.wav</guid>
+    </item>
+    <item>
       <title>Episode 11: Hybrid Search and Cross-Encoder Re-Ranking</title>
       <description>Why pure vector search fails on keyword lookups (names, serial numbers, dates). Combining BM25 keyword search with dense embeddings, plus secondary re-ranking with cross-encoders. Homework: Implement a Reciprocal Rank Fusion (RRF) algorithm combining BM25 and vector similarity scores.</description>
       <pubDate>Sat, 28 Nov 2026 03:36:09 GMT</pubDate>
