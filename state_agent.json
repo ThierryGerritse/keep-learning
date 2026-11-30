@@ -1,4 +1,4 @@
 {
-  "current_episode_index": 12,
-  "previous_episode_summary": "In Episode 12 (Graph Memory and Knowledge Graphs (GraphRAG)), we explored: [\n  \"Yesterday we explored how Graph Memory and Knowledge Graphs enhance RAG systems by mapping complex relationships between data points.\",\n  \"We discussed how this interconnected approach overcomes traditional vector search limitations to retrieve deeply contextual and accurate information.\",\n  \"Tune in today as we break down practical strategies for implementing GraphRAG in your own AI architectures.\"\n]"
+  "current_episode_index": 13,
+  "previous_episode_summary": "In Episode 13 (Passive Profile Extraction - Teaching the Agent to Learn You), we explored: {\n  \"episode\": 13,\n  \"title\": \"Passive Profile Extraction - Teaching the Agent to Learn You\",\n  \"summary\": [\n    \"Today we explored passive profile extraction, teaching your AI agent to learn your preferences and habits automatically in the background.\",\n    \"We discussed how agents can analyze your daily interactions and workflows without requiring explicit surveys or manual configurations.\",\n    \"Tune in to learn how this continuous adaptation makes your agent increasingly personalized and radically reduces your cognitive load.\"\n  ]\n}"
 }
