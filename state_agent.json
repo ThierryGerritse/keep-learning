@@ -1,4 +1,4 @@
 {
-  "current_episode_index": 14,
-  "previous_episode_summary": "In Episode 14 (Function Calling Mechanics - Giving the Model Hands), we explored: {\n  \"summary\": [\n    \"This episode demystifies function calling by explaining how models can bridge the gap between text generation and executing real-world actions via external APIs.\",\n    \"We broke down the mechanics of tool definitions, showing how structured schemas allow models to intelligently request specific parameters for tasks.\",\n    \"By walking through the full lifecycle of a function call, we highlighted how to safely handle responses and integrate them back into your conversational flows.\"\n  ]\n}"
+  "current_episode_index": 15,
+  "previous_episode_summary": "In Episode 15 (Designing Fault-Tolerant, Self-Healing Tools), we explored: [\n  \"Yesterday we explored how to build fault-tolerant, self-healing tools that gracefully handle unexpected failures without crashing.\",\n  \"We focused on designing proactive recovery mechanisms and robust error handling to keep your systems resilient in production.\",\n  \"Tune in today as we take these concepts further and look at how to automate those recovery loops even more effectively.\"\n]"
 }
