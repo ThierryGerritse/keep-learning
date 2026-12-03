@@ -1,4 +1,4 @@
 {
-  "current_episode_index": 15,
-  "previous_episode_summary": "In Episode 15 (Designing Fault-Tolerant, Self-Healing Tools), we explored: [\n  \"Yesterday we explored how to build fault-tolerant, self-healing tools that gracefully handle unexpected failures without crashing.\",\n  \"We focused on designing proactive recovery mechanisms and robust error handling to keep your systems resilient in production.\",\n  \"Tune in today as we take these concepts further and look at how to automate those recovery loops even more effectively.\"\n]"
+  "current_episode_index": 16,
+  "previous_episode_summary": "In Episode 16 (Connecting the Core Productivity Stack - Calendar & Time), we explored: {\n  \"summary\": \"Today we explored how to integrate your calendar and time management tools to form the backbone of a high-performance productivity stack. We discussed practical strategies for ruthlessly protecting your schedule, batching tasks, and eliminating context switching to reclaim deep focus. Implementing these core habits will help you stop reacting to your day and start intentionally designing it.\"\n}"
 }

@@ -2,6 +2,13 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <item>
+      <title>Episode 16: Connecting the Core Productivity Stack - Calendar & Time</title>
+      <description>Integrating Google Calendar / CalDAV: time-zone arithmetic, resolving relative time ('next Tuesday at 3pm'), handling conflicts, and programmatic availability calculations. Homework: Connect a calendar API tool and prompt your agent to find open 45-minute slots tomorrow afternoon.</description>
+      <pubDate>Thu, 03 Dec 2026 03:33:40 GMT</pubDate>
+      <enclosure url="https://ThierryGerritse.github.io/keep-learning/agent_ep_16_2026-12-03_0328.wav" type="audio/wav" length="23661164" />
+      <guid>https://ThierryGerritse.github.io/keep-learning/agent_ep_16_2026-12-03_0328.wav</guid>
+    </item>
+    <item>
       <title>Episode 15: Designing Fault-Tolerant, Self-Healing Tools</title>
       <description>Defensive tool engineering: strict type coercion, detailed error messages fed back to the LLM for self-correction, and retry policies for flaky external APIs. Homework: Implement a tool handler that intercepts JSONDecode errors and asks the LLM to auto-correct the arguments.</description>
       <pubDate>Wed, 02 Dec 2026 03:37:04 GMT</pubDate>
