@@ -1,4 +1,4 @@
 {
-  "current_episode_index": 16,
-  "previous_episode_summary": "In Episode 16 (Connecting the Core Productivity Stack - Calendar & Time), we explored: {\n  \"summary\": \"Today we explored how to integrate your calendar and time management tools to form the backbone of a high-performance productivity stack. We discussed practical strategies for ruthlessly protecting your schedule, batching tasks, and eliminating context switching to reclaim deep focus. Implementing these core habits will help you stop reacting to your day and start intentionally designing it.\"\n}"
+  "current_episode_index": 17,
+  "previous_episode_summary": "In Episode 17 (Email and Communication Pipelines), we explored: {\n  \"episode\": 17,\n  \"title\": \"Email and Communication Pipelines\",\n  \"recap\": \"In Episode 17, we dug into building resilient communication pipelines by decoupling transactional messaging using message queues and background workers. We tackled critical production challenges like handling provider failovers, enforcing idempotency to eliminate duplicate sends, and maintaining high deliverability rates. Finally, we highlighted best practices for processing webhook events to manage bounces, unsubscribes, and user preferences cleanly.\"\n}"
 }
