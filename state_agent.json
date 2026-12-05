@@ -1,4 +1,4 @@
 {
-  "current_episode_index": 17,
-  "previous_episode_summary": "In Episode 17 (Email and Communication Pipelines), we explored: {\n  \"episode\": 17,\n  \"title\": \"Email and Communication Pipelines\",\n  \"recap\": \"In Episode 17, we dug into building resilient communication pipelines by decoupling transactional messaging using message queues and background workers. We tackled critical production challenges like handling provider failovers, enforcing idempotency to eliminate duplicate sends, and maintaining high deliverability rates. Finally, we highlighted best practices for processing webhook events to manage bounces, unsubscribes, and user preferences cleanly.\"\n}"
+  "current_episode_index": 18,
+  "previous_episode_summary": "In Episode 18 (Note Systems & Digital Brain Synchronization), we explored: {\n  \"episode\": \"Episode 18: Note Systems & Digital Brain Synchronization\",\n  \"recap\": \"In yesterday's episode, we tackled information overload by breaking down how to build an effective digital 'second brain' using modern note-taking frameworks. We explored the best cross-platform sync workflows to ensure your fleeting ideas and structured research stay aligned without friction. Finally, we shared practical daily routines to turn passive capture into an automated, actionable knowledge engine.\"\n}"
 }

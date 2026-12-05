@@ -2,6 +2,13 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <item>
+      <title>Episode 18: Note Systems & Digital Brain Synchronization</title>
+      <description>Interfacing with your second brain (Obsidian vaults, local Markdown files, Notion API). Parsing frontmatter, appending daily log entries, and automated bi-directional indexing. Homework: Write an agent tool that appends structured meeting notes directly to a daily Markdown file.</description>
+      <pubDate>Sat, 05 Dec 2026 03:34:14 GMT</pubDate>
+      <enclosure url="https://ThierryGerritse.github.io/keep-learning/agent_ep_18_2026-12-05_0328.wav" type="audio/wav" length="37886444" />
+      <guid>https://ThierryGerritse.github.io/keep-learning/agent_ep_18_2026-12-05_0328.wav</guid>
+    </item>
+    <item>
       <title>Episode 17: Email and Communication Pipelines</title>
       <description>IMAP/SMTP vs modern REST APIs (Gmail/Outlook). The crucial policy difference between 'Drafting' and 'Sending', plus automated triage, labeling, and summarization. Homework: Build an automated inbox triage script that classifies unread emails into: Action Required, Informational, or Spam.</description>
       <pubDate>Fri, 04 Dec 2026 03:41:20 GMT</pubDate>
