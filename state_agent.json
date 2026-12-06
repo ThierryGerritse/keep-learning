@@ -1,4 +1,4 @@
 {
-  "current_episode_index": 18,
-  "previous_episode_summary": "In Episode 18 (Note Systems & Digital Brain Synchronization), we explored: {\n  \"episode\": \"Episode 18: Note Systems & Digital Brain Synchronization\",\n  \"recap\": \"In yesterday's episode, we tackled information overload by breaking down how to build an effective digital 'second brain' using modern note-taking frameworks. We explored the best cross-platform sync workflows to ensure your fleeting ideas and structured research stay aligned without friction. Finally, we shared practical daily routines to turn passive capture into an automated, actionable knowledge engine.\"\n}"
+  "current_episode_index": 19,
+  "previous_episode_summary": "In Episode 19 (Live Web Search and Headless Browser Scraping), we explored: {\n  \"episode\": 19,\n  \"title\": \"Live Web Search and Headless Browser Scraping\",\n  \"recap\": \"Yesterday, we broke down how to give AI agents real-time access to the internet using live search APIs alongside headless browsers like Playwright and Puppeteer. We weighed the trade-offs between lightning-fast API queries and the heavy-duty rendering needed to extract data from modern, JavaScript-heavy sites. Finally, we shared practical strategies to bypass anti-bot defenses so your scrapers can reliably pull live context without getting blocked.\"\n}"
 }

@@ -2,6 +2,13 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <item>
+      <title>Episode 19: Live Web Search and Headless Browser Scraping</title>
+      <description>Augmenting the agent with real-time web capabilities using Tavily, Serper, and headless Playwright. Cleaning HTML DOM to preserve tokens while extracting relevant data. Homework: Build a web research tool that searches a topic, fetches the top URL, and returns clean Markdown.</description>
+      <pubDate>Sun, 06 Dec 2026 03:31:59 GMT</pubDate>
+      <enclosure url="https://ThierryGerritse.github.io/keep-learning/agent_ep_19_2026-12-06_0328.wav" type="audio/wav" length="40756844" />
+      <guid>https://ThierryGerritse.github.io/keep-learning/agent_ep_19_2026-12-06_0328.wav</guid>
+    </item>
+    <item>
       <title>Episode 18: Note Systems & Digital Brain Synchronization</title>
       <description>Interfacing with your second brain (Obsidian vaults, local Markdown files, Notion API). Parsing frontmatter, appending daily log entries, and automated bi-directional indexing. Homework: Write an agent tool that appends structured meeting notes directly to a daily Markdown file.</description>
       <pubDate>Sat, 05 Dec 2026 03:34:14 GMT</pubDate>
