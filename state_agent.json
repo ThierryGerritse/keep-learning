@@ -1,4 +1,4 @@
 {
-  "current_episode_index": 19,
-  "previous_episode_summary": "In Episode 19 (Live Web Search and Headless Browser Scraping), we explored: {\n  \"episode\": 19,\n  \"title\": \"Live Web Search and Headless Browser Scraping\",\n  \"recap\": \"Yesterday, we broke down how to give AI agents real-time access to the internet using live search APIs alongside headless browsers like Playwright and Puppeteer. We weighed the trade-offs between lightning-fast API queries and the heavy-duty rendering needed to extract data from modern, JavaScript-heavy sites. Finally, we shared practical strategies to bypass anti-bot defenses so your scrapers can reliably pull live context without getting blocked.\"\n}"
+  "current_episode_index": 20,
+  "previous_episode_summary": "In Episode 20 (Safety Architectures and Human-in-the-Loop (HITL)), we explored: [\n  \"In episode twenty, we explored how safety architectures and human-in-the-loop systems act as essential guardrails for AI deployment.\",\n  \"We discussed the critical balance between automated constraints and human oversight to prevent catastrophic failures.\",\n  \"Tune in tomorrow as we break down how to implement these layers effectively without sacrificing system performance.\"\n]"
 }

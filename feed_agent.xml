@@ -2,6 +2,13 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <item>
+      <title>Episode 20: Safety Architectures and Human-in-the-Loop (HITL)</title>
+      <description>Principle of least privilege for agents: separating read-only queries from mutating/destructive operations. Implementing approval gates via CLI or smartphone confirmations. Homework: Create a permission decorator `@requires_approval` that pauses execution on destructive tool actions.</description>
+      <pubDate>Tue, 08 Dec 2026 03:31:04 GMT</pubDate>
+      <enclosure url="https://ThierryGerritse.github.io/keep-learning/agent_ep_20_2026-12-08_0328.wav" type="audio/wav" length="31105484" />
+      <guid>https://ThierryGerritse.github.io/keep-learning/agent_ep_20_2026-12-08_0328.wav</guid>
+    </item>
+    <item>
       <title>Episode 19: Live Web Search and Headless Browser Scraping</title>
       <description>Augmenting the agent with real-time web capabilities using Tavily, Serper, and headless Playwright. Cleaning HTML DOM to preserve tokens while extracting relevant data. Homework: Build a web research tool that searches a topic, fetches the top URL, and returns clean Markdown.</description>
       <pubDate>Sun, 06 Dec 2026 03:31:59 GMT</pubDate>
