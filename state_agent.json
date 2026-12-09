@@ -1,4 +1,4 @@
 {
-  "current_episode_index": 20,
-  "previous_episode_summary": "In Episode 20 (Safety Architectures and Human-in-the-Loop (HITL)), we explored: [\n  \"In episode twenty, we explored how safety architectures and human-in-the-loop systems act as essential guardrails for AI deployment.\",\n  \"We discussed the critical balance between automated constraints and human oversight to prevent catastrophic failures.\",\n  \"Tune in tomorrow as we break down how to implement these layers effectively without sacrificing system performance.\"\n]"
+  "current_episode_index": 21,
+  "previous_episode_summary": "In Episode 21 (Autonomous Planning - ReAct, Plan-and-Solve, and DAGs), we explored: {\n  \"summary\": \"Today we explored autonomous planning techniques like ReAct, Plan-and-Solve, and DAGs to help AI agents reason and execute complex tasks more effectively. We broke down how these frameworks enable models to break down problems, adapt to new information, and manage multi-step workflows. Tune in tomorrow as we put these concepts into practice and build our own autonomous agent pipeline.\"\n}"
 }
