@@ -1,4 +1,4 @@
 {
-  "current_episode_index": 21,
-  "previous_episode_summary": "In Episode 21 (Autonomous Planning - ReAct, Plan-and-Solve, and DAGs), we explored: {\n  \"summary\": \"Today we explored autonomous planning techniques like ReAct, Plan-and-Solve, and DAGs to help AI agents reason and execute complex tasks more effectively. We broke down how these frameworks enable models to break down problems, adapt to new information, and manage multi-step workflows. Tune in tomorrow as we put these concepts into practice and build our own autonomous agent pipeline.\"\n}"
+  "current_episode_index": 22,
+  "previous_episode_summary": "In Episode 22 (State Machines and Orchestration Frameworks), we explored: {\n  \"summary\": \"In Episode 22, we unpacked the power of state machines and how they bring predictability to complex distributed systems. We compared modern orchestration frameworks like Temporal and AWS Step Functions, weighing the trade-offs between centralized orchestration and decentralized choreography. The big takeaway was that explicitly modeling long-running workflows makes failure handling, retries, and system observability significantly easier to manage.\"\n}"
 }
