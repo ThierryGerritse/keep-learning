@@ -1,4 +1,4 @@
 {
-  "current_episode_index": 22,
-  "previous_episode_summary": "In Episode 22 (State Machines and Orchestration Frameworks), we explored: {\n  \"summary\": \"In Episode 22, we unpacked the power of state machines and how they bring predictability to complex distributed systems. We compared modern orchestration frameworks like Temporal and AWS Step Functions, weighing the trade-offs between centralized orchestration and decentralized choreography. The big takeaway was that explicitly modeling long-running workflows makes failure handling, retries, and system observability significantly easier to manage.\"\n}"
+  "current_episode_index": 23,
+  "previous_episode_summary": "In Episode 23 (Multi-Agent Specialization - The Router and Specialist Pattern), we explored: {\"recap\": \"Yesterday, we broke down the Router and Specialist pattern, exploring how a centralized routing agent triages incoming prompts and delegates them to specialized, domain-specific agents. We discussed how this division of labor eliminates context bloat and significantly boosts output quality compared to using a single, monolithic model. Finally, we touched on best practices for designing reliable intent classification to ensure smooth handoffs across your entire agent pipeline.\"}"
 }

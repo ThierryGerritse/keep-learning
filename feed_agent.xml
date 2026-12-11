@@ -2,6 +2,13 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <item>
+      <title>Episode 23: Multi-Agent Specialization - The Router and Specialist Pattern</title>
+      <description>Why monolithic single agents fail on complex tasks. Designing an Orchestrator/Router that delegates to specialized sub-agents (e.g., Researcher, Coder, Scheduler, Secretary). Homework: Implement a router agent that inspects incoming queries and dispatches to either a 'Personal Data Agent' or 'Coding Agent'.</description>
+      <pubDate>Fri, 11 Dec 2026 03:35:50 GMT</pubDate>
+      <enclosure url="https://ThierryGerritse.github.io/keep-learning/agent_ep_23_2026-12-11_0328.wav" type="audio/wav" length="37373804" />
+      <guid>https://ThierryGerritse.github.io/keep-learning/agent_ep_23_2026-12-11_0328.wav</guid>
+    </item>
+    <item>
       <title>Episode 22: State Machines and Orchestration Frameworks</title>
       <description>State-driven execution: LangGraph vs LlamaIndex Workflows vs raw Python state machines. Managing execution checkpoints, rollbacks, and persistent session state. Homework: Build a 3-node state machine (Plan -> Execute -> Reflect) in pure Python.</description>
       <pubDate>Thu, 10 Dec 2026 03:36:11 GMT</pubDate>
